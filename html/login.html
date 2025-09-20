@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anime Slayers - تسجيل الدخول</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container">
+            <div class="logo">
+                <h1><i class="fas fa-sword"></i> Anime Slayers</h1>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="../index.html">الرئيسية</a></li>
+                <li><a href="about.html">من نحن</a></li>
+                <li><a href="services.html">خدماتنا</a></li>
+                <li><a href="contact.html">اتصل بنا</a></li>
+                <li><a href="login.html" class="active">تسجيل الدخول</a></li>
+                <li><a href="register.html">إنشاء حساب</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <section class="login-section">
+            <div class="container">
+                <div class="login-container">
+                    <div class="login-header">
+                        <h1><i class="fas fa-sign-in-alt"></i> تسجيل الدخول</h1>
+                        <p>مرحباً بعودتك! سجل دخولك للوصول إلى حسابك</p>
+                    </div>
+
+                    <form class="login-form" id="loginForm" novalidate>
+                        <div class="form-group">
+                            <label for="loginEmail">
+                                <i class="fas fa-envelope"></i> البريد الإلكتروني
+                            </label>
+                            <input type="email" id="loginEmail" name="email" required>
+                            <div class="error-message" id="emailError"></div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="loginPassword">
+                                <i class="fas fa-lock"></i> كلمة المرور
+                            </label>
+                            <div class="password-input">
+                                <input type="password" id="loginPassword" name="password" required>
+                                <button type="button" class="toggle-password" onclick="togglePassword('loginPassword')">
+                                    <i class="fas fa-eye" id="toggleIcon"></i>
+                                </button>
+                            </div>
+                            <div class="error-message" id="passwordError"></div>
+                        </div>
+
+                        <div class="form-options">
+                            <div class="remember-me">
+                                <input type="checkbox" id="rememberMe" name="remember">
+                                <label for="rememberMe">تذكرني</label>
+                            </div>
+                            <a href="#" class="forgot-password">نسيت كلمة المرور؟</a>
+                        </div>
+
+                        <button type="submit" class="login-btn">
+                            <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                        </button>
+
+                        <div class="form-divider">
+                            <span>أو</span>
+                        </div>
+
+                        <div class="social-login">
+                            <button type="button" class="social-btn google-btn">
+                                <i class="fab fa-google"></i> تسجيل الدخول بـ Google
+                            </button>
+                            <button type="button" class="social-btn facebook-btn">
+                                <i class="fab fa-facebook-f"></i> تسجيل الدخول بـ Facebook
+                            </button>
+                        </div>
+
+                        <div class="signup-link">
+                            <p>ليس لديك حساب؟ <a href="register.html">إنشاء حساب جديد</a></p>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="login-benefits">
+                    <h2>مميزات تسجيل الدخول</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <i class="fas fa-bookmark"></i>
+                            <h3>حفظ المفضلة</h3>
+                            <p>احفظ الحلقات والسلاسل المفضلة لديك</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-history"></i>
+                            <h3>تاريخ المشاهدة</h3>
+                            <p>تتبع ما شاهدته واستكمل من حيث توقفت</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-bell"></i>
+                            <h3>التنبيهات</h3>
+                            <p>احصل على تنبيهات للحلقات الجديدة</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-comments"></i>
+                            <h3>المشاركة</h3>
+                            <p>شارك في المناقشات واكتب التعليقات</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <aside class="sidebar">
+        <div class="widget">
+            <h3>نصائح الأمان</h3>
+            <ul class="security-tips">
+                <li>
+                    <i class="fas fa-shield-alt"></i>
+                    استخدم كلمة مرور قوية
+                </li>
+                <li>
+                    <i class="fas fa-user-secret"></i>
+                    لا تشارك بيانات حسابك
+                </li>
+                <li>
+                    <i class="fas fa-sign-out-alt"></i>
+                    سجل خروجك من الأجهزة العامة
+                </li>
+                <li>
+                    <i class="fas fa-sync-alt"></i>
+                    غير كلمة المرور بانتظام
+                </li>
+            </ul>
+        </div>
+
+        <div class="widget">
+            <h3>مشاكل تسجيل الدخول؟</h3>
+            <div class="help-section">
+                <p>إذا كنت تواجه مشكلة في تسجيل الدخول:</p>
+                <ul>
+                    <li>تأكد من صحة البريد الإلكتروني</li>
+                    <li>تحقق من كلمة المرور</li>
+                    <li>امسح ذاكرة التخزين المؤقت</li>
+                    <li><a href="contact.html">اتصل بالدعم الفني</a></li>
+                </ul>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast-notification">
+        <div class="toast-content">
+            <i class="toast-icon"></i>
+            <span class="toast-message"></span>
+        </div>
+        <button class="toast-close" onclick="hideToast()">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Anime Slayers</h3>
+                    <p>موقعك المفضل لكل ما يخص عالم الأنمي والمانجا</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="../index.html">الرئيسية</a></li>
+                        <li><a href="about.html">من نحن</a></li>
+                        <li><a href="services.html">خدماتنا</a></li>
+                        <li><a href="contact.html">اتصل بنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Anime Slayers. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/script.js"></script>
+</body>
+</html>
+
